@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [0.1.3] - 2026-12-09
+
 ### Changed
 
 - Trademark notice for Tilt (no logo: the Tilt terms of use forbid using its logos and trademarks without written permission)
@@ -47,6 +49,7 @@ the notes of the version's GitHub Release.
   current up to 3 minutes old, dated up to 15 minutes, never older (on the
   Tilt Pi clock).
 
-[Unreleased]: https://github.com/LM1LC3N7/gladys-tilt-pi/compare/v0.1.2...HEAD
+[Unreleased]: https://github.com/LM1LC3N7/gladys-tilt-pi/compare/v0.1.3...HEAD
+[0.1.3]: https://github.com/LM1LC3N7/gladys-tilt-pi/compare/v0.1.2...v0.1.3
 [0.1.2]: https://github.com/LM1LC3N7/gladys-tilt-pi/compare/v0.1.1...v0.1.2
 [0.1.1]: https://github.com/LM1LC3N7/gladys-tilt-pi/releases/tag/v0.1.1
