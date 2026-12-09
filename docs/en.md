@@ -160,5 +160,6 @@ temperature.
 Built after [michaelheyman/tilt-pi](https://github.com/michaelheyman/tilt-pi)
 (MIT, Michael Heyman), the library of the Tilt Pi integration of Home
 Assistant: the route, the fields and their units are ported to JavaScript.
-Its notice is in `THIRD_PARTY_NOTICES.md`. Tilt is a trademark of its
-owner; this connector is free and unofficial.
+Its notice is in `THIRD_PARTY_NOTICES.md`. This connector is free and unofficial.
+
+Tilt and its logo are trademarks of Baron Brew Equipment LLC. This integration is unofficial and is not affiliated with, endorsed or sponsored by Baron Brew Equipment LLC.

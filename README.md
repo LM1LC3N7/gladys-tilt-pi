@@ -69,4 +69,6 @@ Its notice is in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 
 ## License
 
-Apache-2.0 ([LICENSE](LICENSE)). Tilt is a trademark of its owner.
+Apache-2.0 ([LICENSE](LICENSE)).
+
+Tilt and its logo are trademarks of Baron Brew Equipment LLC. This integration is unofficial and is not affiliated with, endorsed or sponsored by Baron Brew Equipment LLC.

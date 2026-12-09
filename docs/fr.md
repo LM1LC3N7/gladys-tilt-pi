@@ -170,5 +170,6 @@ ne garde des réponses que la couleur, la densité et la température.
 Construite d'après [michaelheyman/tilt-pi](https://github.com/michaelheyman/tilt-pi)
 (MIT, Michael Heyman), la bibliothèque de l'intégration Tilt Pi de Home
 Assistant : la route, les champs et leurs unités sont portés en JavaScript.
-Sa notice est dans `THIRD_PARTY_NOTICES.md`. Tilt est une marque de son
-propriétaire ; ce connecteur est gratuit et non officiel.
+Sa notice est dans `THIRD_PARTY_NOTICES.md`. Ce connecteur est gratuit et non officiel.
+
+Tilt et son logo sont des marques de Baron Brew Equipment LLC. Cette intégration est non officielle, sans lien avec Baron Brew Equipment LLC ni approuvée par Baron Brew Equipment LLC.

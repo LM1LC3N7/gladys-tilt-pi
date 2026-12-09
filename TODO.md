@@ -147,3 +147,4 @@ copied, so nothing is added to `THIRD_PARTY_NOTICES.md`.
 - The signal (`rssi`) and the battery age of the Tilt, if the Tilt Pi gives
   them reliably.
 - The beer name of the Tilt Pi in the test button.
+- Official logo (rule of Louis 2026-12-05): forbidden. https://tilthydrometer.com/pages/terms-of-use: Baron Brew trademarks "may not be used in connection with any product or service that is not Baron Brew's"; no Baron Brew Equipment logo or proprietary graphic without express written permission. Owner Baron Brew Equipment LLC read there. Header logo exists but the terms forbid it.

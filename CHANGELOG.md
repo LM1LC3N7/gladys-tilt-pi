@@ -10,6 +10,10 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+### Changed
+
+- Trademark notice for Tilt (no logo: the Tilt terms of use forbid using its logos and trademarks without written permission)
+
 ## [0.1.2] - 2026-12-04
 
 ### Security
